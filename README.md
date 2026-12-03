@@ -13,7 +13,7 @@
 
 #### Background & Credentials
 - **Founder & CEO**, [Super Amplify](https://superamplify.com)
-- **Founder**, MyRetirementPlan.ai · **Host**, *The Enterprise AI Playbook*
+- **Host**, *The Enterprise AI Playbook*
 - **M.S. in Financial Mathematics**, University of Chicago · **Boston University**
 - **Lean Six Sigma Black Belt** · **CIMA®** · **AIF®**
 
